@@ -1,84 +1,84 @@
 {
-  "lastUpdated": "2026-12-08T07:50:28Z",
-  "sgdUsdRate": 0.77344,
+  "lastUpdated": "2026-12-09T07:01:01Z",
+  "sgdUsdRate": 0.77271,
   "prices": {
     "AAPL": {
-      "price": 349.46,
-      "change": 3.59,
-      "changePct": 1.038,
-      "ts": 1796716228933
+      "price": 354.05,
+      "change": 4.59,
+      "changePct": 1.3135,
+      "ts": 1796799661626
     },
     "AMZN": {
-      "price": 255.26,
-      "change": 0.74,
-      "changePct": 0.2907,
-      "ts": 1796716228933
+      "price": 259.43,
+      "change": 4.17,
+      "changePct": 1.6336,
+      "ts": 1796799661626
     },
     "CQQQ": {
-      "price": 36.67,
-      "change": -0.04,
-      "changePct": -0.109,
-      "ts": 1796716228934
+      "price": 37.47,
+      "change": 0.8,
+      "changePct": 2.1816,
+      "ts": 1796799661627
     },
     "GOOGL": {
-      "price": 287.75,
-      "change": 2.58,
-      "changePct": 0.9047,
-      "ts": 1796716228934
+      "price": 284.55,
+      "change": -3.2,
+      "changePct": -1.1121,
+      "ts": 1796799661627
     },
     "LKNCY": {
-      "price": 35.85,
-      "change": 0.71,
-      "changePct": 2.0205,
-      "ts": 1796716228935
+      "price": 34.83,
+      "change": -1.02,
+      "changePct": -2.8452,
+      "ts": 1796799661628
     },
     "NVDA": {
-      "price": 130.87,
-      "change": -7.94,
-      "changePct": -5.7201,
-      "ts": 1796716228935
+      "price": 129.86,
+      "change": -1.01,
+      "changePct": -0.7718,
+      "ts": 1796799661628
     },
     "SPY": {
-      "price": 721.14,
-      "change": -6.94,
-      "changePct": -0.9532,
-      "ts": 1796716228936
+      "price": 724.36,
+      "change": 3.22,
+      "changePct": 0.4465,
+      "ts": 1796799661629
     },
     "TSM": {
-      "price": 340.8,
-      "change": -17.61,
-      "changePct": -4.9134,
-      "ts": 1796716228936
+      "price": 337.64,
+      "change": -3.16,
+      "changePct": -0.9272,
+      "ts": 1796799661630
     },
     "VOO": {
-      "price": 662.89,
-      "change": -6.48,
-      "changePct": -0.9681,
-      "ts": 1796716228936
+      "price": 665.88,
+      "change": 2.99,
+      "changePct": 0.4511,
+      "ts": 1796799661630
     },
     "AJBU.SI": {
-      "price": 1.99,
-      "change": -0.03,
-      "changePct": -1.4851,
-      "ts": 1796716228937
+      "price": 2.01,
+      "change": 0.02,
+      "changePct": 1.005,
+      "ts": 1796799661631
     },
     "D05.SI": {
-      "price": 65.09,
-      "change": -0.71,
-      "changePct": -1.079,
-      "ts": 1796716228937
+      "price": 64.67,
+      "change": -0.83,
+      "changePct": -1.2672,
+      "ts": 1796799661631
     },
     "ME8U.SI": {
-      "price": 1.6,
-      "change": -0.03,
-      "changePct": -1.8405,
-      "ts": 1796716228938
+      "price": 1.59,
+      "change": -0.01,
+      "changePct": -0.625,
+      "ts": 1796799661632
     },
     "N2IU.SI": {
-      "price": 1.08,
+      "price": 1.07,
       "change": -0.02,
-      "changePct": -1.8182,
-      "ts": 1796716228938
+      "changePct": -1.8349,
+      "ts": 1796799661632
     }
   }
 }
