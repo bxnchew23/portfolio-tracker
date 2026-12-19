@@ -1,84 +1,84 @@
 {
-  "lastUpdated": "2026-12-18T01:40:03Z",
-  "sgdUsdRate": 0.76871,
+  "lastUpdated": "2026-12-19T01:32:45Z",
+  "sgdUsdRate": 0.76781,
   "prices": {
     "AAPL": {
-      "price": 326.57,
+      "price": 328.73,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003679
+      "ts": 1797643965968
     },
     "AMZN": {
-      "price": 250.29,
+      "price": 259.43,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003679
+      "ts": 1797643965969
     },
     "CQQQ": {
-      "price": 36.96,
+      "price": 37.42,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003679
+      "ts": 1797643965969
     },
     "GOOGL": {
-      "price": 266.0,
+      "price": 279.92,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003680
+      "ts": 1797643965969
     },
     "LKNCY": {
-      "price": 35.55,
-      "change": -1.48,
-      "changePct": -3.9968,
-      "ts": 1797558003680
+      "price": 35.5,
+      "change": 0.0,
+      "changePct": 0.0,
+      "ts": 1797643965969
     },
     "NVDA": {
-      "price": 123.28,
+      "price": 137.77,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003680
+      "ts": 1797643965969
     },
     "SPY": {
-      "price": 696.15,
+      "price": 719.14,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003681
+      "ts": 1797643965970
     },
     "TSM": {
-      "price": 333.4,
+      "price": 357.07,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003681
+      "ts": 1797643965970
     },
     "VOO": {
-      "price": 639.83,
+      "price": 660.95,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1797558003681
+      "ts": 1797643965970
     },
     "AJBU.SI": {
-      "price": 2.0,
-      "change": 0.01,
-      "changePct": 0.5025,
-      "ts": 1797558003682
+      "price": 2.02,
+      "change": 0.03,
+      "changePct": 1.5075,
+      "ts": 1797643965970
     },
     "D05.SI": {
-      "price": 59.84,
-      "change": 0.28,
-      "changePct": 0.4701,
-      "ts": 1797558003682
+      "price": 59.3,
+      "change": -0.26,
+      "changePct": -0.4365,
+      "ts": 1797643965970
     },
     "ME8U.SI": {
-      "price": 1.6,
-      "change": -0.01,
-      "changePct": -0.6211,
-      "ts": 1797558003682
+      "price": 1.63,
+      "change": 0.02,
+      "changePct": 1.2422,
+      "ts": 1797643965970
     },
     "N2IU.SI": {
-      "price": 1.1,
-      "change": 0.01,
-      "changePct": 0.9174,
-      "ts": 1797558003683
+      "price": 1.12,
+      "change": 0.03,
+      "changePct": 2.7523,
+      "ts": 1797643965971
     }
   }
 }
