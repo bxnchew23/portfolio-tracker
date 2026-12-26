@@ -1,84 +1,84 @@
 {
-  "lastUpdated": "2026-12-25T02:43:41Z",
-  "sgdUsdRate": 0.76975,
+  "lastUpdated": "2026-12-26T02:33:21Z",
+  "sgdUsdRate": 0.77,
   "prices": {
     "AAPL": {
       "price": 345.67,
       "change": 3.24,
       "changePct": 0.9462,
-      "ts": 1798166621416
+      "ts": 1798252401561
     },
     "AMZN": {
       "price": 274.21,
       "change": 0.97,
       "changePct": 0.355,
-      "ts": 1798166621417
+      "ts": 1798252401562
     },
     "CQQQ": {
       "price": 37.05,
       "change": 0.31,
       "changePct": 0.8438,
-      "ts": 1798166621417
+      "ts": 1798252401562
     },
     "GOOGL": {
       "price": 292.91,
       "change": 3.49,
       "changePct": 1.2059,
-      "ts": 1798166621417
+      "ts": 1798252401563
     },
     "LKNCY": {
       "price": 37.0,
       "change": 0.86,
       "changePct": 2.3796,
-      "ts": 1798166621417
+      "ts": 1798252401563
     },
     "NVDA": {
       "price": 141.83,
       "change": 1.02,
       "changePct": 0.7244,
-      "ts": 1798166621418
+      "ts": 1798252401564
     },
     "SPY": {
       "price": 740.23,
       "change": 5.79,
       "changePct": 0.7884,
-      "ts": 1798166621418
+      "ts": 1798252401564
     },
     "TSM": {
       "price": 348.11,
       "change": -1.74,
       "changePct": -0.4974,
-      "ts": 1798166621418
+      "ts": 1798252401565
     },
     "VOO": {
       "price": 680.68,
       "change": 5.29,
       "changePct": 0.7832,
-      "ts": 1798166621419
+      "ts": 1798252401565
     },
     "AJBU.SI": {
       "price": 2.07,
       "change": 0.01,
       "changePct": 0.4854,
-      "ts": 1798166621419
+      "ts": 1798252401565
     },
     "D05.SI": {
       "price": 61.13,
       "change": 0.29,
       "changePct": 0.4767,
-      "ts": 1798166621419
+      "ts": 1798252401566
     },
     "ME8U.SI": {
       "price": 1.66,
       "change": 0.01,
       "changePct": 0.6061,
-      "ts": 1798166621419
+      "ts": 1798252401566
     },
     "N2IU.SI": {
       "price": 1.13,
       "change": 0.0,
       "changePct": 0.0,
-      "ts": 1798166621420
+      "ts": 1798252401567
     }
   }
 }
